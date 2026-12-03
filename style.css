@@ -1,0 +1,5 @@
+body{margin:0;background:#0C0D0F;color:#F3F2EE;font:17px/1.7 -apple-system,"Heebo",Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 22px 80px}
+h1{font-size:34px;line-height:1.2;margin:0 0 6px}h2{font-size:20px;margin:34px 0 6px}
+p,li{color:rgba(243,242,238,.78)}a{color:#FFB224}.en{direction:ltr;text-align:left;border-top:1px solid rgba(255,255,255,.1);margin-top:48px;padding-top:24px}
+.lens{width:44px;height:44px;border-radius:50%;border:12px solid #FFB224;box-sizing:border-box;margin-bottom:18px}
